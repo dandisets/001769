@@ -1,0 +1,61 @@
+{
+  "Manufacturer": "Custom",
+  "ManufacturersModelName": "Custom",
+  "StationName": "Human Swept-Source PSOCT System",
+  "InstitutionName": "Martinos Biomedical Imaging Center",
+  "SliceThickness": 0.5,
+  "PixelSize": [
+    0.01,
+    0.01
+  ],
+  "PixelSizeUnits": "mm",
+  "BodyPart": "BRAIN",
+  "BodyPartDetails": "corpus callosum",
+  "SampleEnvironment": "ex vivo",
+  "SampleEmbedding": "agarose",
+  "SampleFixation": "mineral oil",
+  "TissueDeformationScaling": 100,
+  "ChunkTransformationMatrix": [
+    [
+      1,
+      0,
+      7.105
+    ],
+    [
+      0,
+      1,
+      26.6
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "ChunkTransformationMatrixAxis": [
+    "X",
+    "Y"
+  ],
+  "ImageAcquisitionProtocol": "data was acquired using a 1310nm swept-source OCT system with polarization sensitivity; acquisition was performed in a snake-by-rows pattern ordered left-down; acquisition was performed with a 1.015mm step size in X direction and 1.4mm step size in Y direction; acquired at mechanical tilt of 23 degrees; tissue imaged was still on the tissue block and not sliced until after acquisition",
+  "AcquisitionParameters": {
+    "CentralWavelength": "1310 nm",
+    "XStepSize": "1.015 mm",
+    "YStepSize": "1.4 mm",
+    "ZStepSize": "n/a",
+    "XPixelNumber": 175,
+    "YPixelNumber": 175,
+    "ZPixelNumber": 1152,
+    "MechanicalTilt": "23 degrees",
+    "GridOrder": "left-down",
+    "GridType": "snake-by-rows",
+    "GridNumRows": 29,
+    "GridNumCols": 27,
+    "ChunkNumber": 521,
+    "ColNumber": 8,
+    "RowNumber": 20,
+    "Acquisition": "tilted23deg",
+    "SliceNumber": 1,
+    "SampleEmbeddingRefractiveIndex": 1.42
+  },
+  "OtherAcquisitionParameters": "Array order is [spectral sample (1152, k-space), A-line (2 x 175: channel 1 co-polarization, then channel 2 cross-polarization; fast axis, X), B-scan (175; slow axis, Y)]"
+}
