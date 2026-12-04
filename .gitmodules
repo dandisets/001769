@@ -6590,18 +6590,6 @@
 	path = rawdata/sub-I65/strips_raw/sub-I65_sample-slice12_chunk-0003_acq-camera-01.ome.zarr
 	url = https://github.com/dandizarrs/5b4847ea-6547-4a67-b0ed-87e98f4ea24e
 	datalad-id = 6e8025a9-e3c7-460e-b589-aca8764fec96
-[submodule "rawdata/sub-human10um/sample-slice01/full-try_sample-slice01_acq-normal_proc-R3D_OCT.ome.zarr"]
-	path = rawdata/sub-human10um/sample-slice01/full-try_sample-slice01_acq-normal_proc-R3D_OCT.ome.zarr
-	url = https://github.com/dandizarrs/12e96a54-84ae-4f5d-8428-0ce361de7b8f
-	datalad-id = cd806f8a-1668-41bb-8876-9726ca46da28
-[submodule "rawdata/sub-human10um/sample-slice01/full-try_sample-slice01_acq-normal_proc-O3D_OCT.ome.zarr"]
-	path = rawdata/sub-human10um/sample-slice01/full-try_sample-slice01_acq-normal_proc-O3D_OCT.ome.zarr
-	url = https://github.com/dandizarrs/5a3541ca-eedf-42f0-a375-2d43ca1da375
-	datalad-id = 670f4c8f-17cf-4804-a0a3-35efb14e7999
-[submodule "rawdata/sub-human10um/sample-slice01/full-try_sample-slice01_acq-normal_proc-dBI_OCT.ome.zarr"]
-	path = rawdata/sub-human10um/sample-slice01/full-try_sample-slice01_acq-normal_proc-dBI_OCT.ome.zarr
-	url = https://github.com/dandizarrs/aa6a9994-6660-4547-9e96-f407485b082d
-	datalad-id = 436e501b-50a7-4386-aaaf-13f70f01cf31
 [submodule "rawdata/sub-I65/strips_raw/sub-I65_sample-slice12_chunk-0057_acq-camera-01.ome.zarr"]
 	path = rawdata/sub-I65/strips_raw/sub-I65_sample-slice12_chunk-0057_acq-camera-01.ome.zarr
 	url = https://github.com/dandizarrs/33e100fe-54fe-4474-ae6a-57fd3acdb5d2
