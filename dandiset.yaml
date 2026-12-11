@@ -17,10 +17,10 @@ assetsSummary:
     name: OME/NGFF Standard
     schemaKey: StandardsType
   measurementTechnique: []
-  numberOfBytes: 105773433344014
-  numberOfFiles: 29980
+  numberOfBytes: 105802772856087
+  numberOfFiles: 30069
   numberOfSamples: 38
-  numberOfSubjects: 8
+  numberOfSubjects: 9
   schemaKey: AssetsSummary
   species: []
   variableMeasured: []

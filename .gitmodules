@@ -8526,3 +8526,15 @@
 	path = derivatives/sub-I80/stitched/projections/sub-I80-sample-slice015/sub-I80-sample-slice015-acq-ch1_max.ome.zarr
 	url = https://github.com/dandizarrs/ee0010fe-cba1-4892-8bcb-bfacdd8a43de
 	datalad-id = 95eb2dab-a88f-48e7-a76e-31b4671a8b32
+[submodule "derivatives/james/tests/i80_tests/sub-I80-sample-slice015.ome.zarr"]
+	path = derivatives/james/tests/i80_tests/sub-I80-sample-slice015.ome.zarr
+	url = https://github.com/dandizarrs/add5f893-48eb-4d95-8d6d-8fe72e419ad1
+	datalad-id = 953ac4d2-0ea4-44d4-9522-9fa63a83a818
+[submodule "derivatives/james/tests/i80_tests/projections/sub-I80-sample-slice015/sub-I80-sample-slice015_max.ome.zarr"]
+	path = derivatives/james/tests/i80_tests/projections/sub-I80-sample-slice015/sub-I80-sample-slice015_max.ome.zarr
+	url = https://github.com/dandizarrs/4f24b531-9e3a-4ee3-b91b-9b2bf7166c9e
+	datalad-id = f928e98a-e8f6-4070-a3e0-6fc01e17ffc0
+[submodule "derivatives/james/tests/i80_tests/projections/sub-I80-sample-slice015/sub-I80-sample-slice015_min.ome.zarr"]
+	path = derivatives/james/tests/i80_tests/projections/sub-I80-sample-slice015/sub-I80-sample-slice015_min.ome.zarr
+	url = https://github.com/dandizarrs/7ec69503-3fb8-43a5-93de-fb6aa0a2f4e5
+	datalad-id = aba947c1-9ed5-4e33-982d-81c14ee91af8
