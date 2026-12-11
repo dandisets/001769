@@ -8518,3 +8518,11 @@
 	path = derivatives/sub-I80/stitched/sub-I80-sample-slice015-acq-ch1.ome.zarr
 	url = https://github.com/dandizarrs/9aea6044-91f8-4468-ad70-f211e010730a
 	datalad-id = b15c157a-38ce-4de7-b142-cad868229f4f
+[submodule "derivatives/sub-I80/stitched/projections/sub-I80-sample-slice015/sub-I80-sample-slice015-acq-ch1_min.ome.zarr"]
+	path = derivatives/sub-I80/stitched/projections/sub-I80-sample-slice015/sub-I80-sample-slice015-acq-ch1_min.ome.zarr
+	url = https://github.com/dandizarrs/5952e2c7-c95a-4566-a374-07524a55ee4a
+	datalad-id = 523774dc-9a38-457a-b46b-3f8f47dbc452
+[submodule "derivatives/sub-I80/stitched/projections/sub-I80-sample-slice015/sub-I80-sample-slice015-acq-ch1_max.ome.zarr"]
+	path = derivatives/sub-I80/stitched/projections/sub-I80-sample-slice015/sub-I80-sample-slice015-acq-ch1_max.ome.zarr
+	url = https://github.com/dandizarrs/ee0010fe-cba1-4892-8bcb-bfacdd8a43de
+	datalad-id = 95eb2dab-a88f-48e7-a76e-31b4671a8b32
