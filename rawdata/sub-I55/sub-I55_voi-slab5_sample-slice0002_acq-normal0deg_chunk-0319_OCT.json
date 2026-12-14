@@ -19,12 +19,12 @@
     [
       1,
       0,
-      50.4
+      53.2
     ],
     [
       0,
       1,
-      42.0
+      36.4
     ],
     [
       0,
@@ -48,11 +48,11 @@
     "MechanicalTilt": "0 degrees",
     "GridOrder": "left-down",
     "GridType": "snake-by-rows",
-    "GridNumRows": 29,
-    "GridNumCols": 20,
+    "GridNumRows": 30,
+    "GridNumCols": 23,
     "ChunkNumber": 319,
-    "ColNumber": 19,
-    "RowNumber": 16,
+    "ColNumber": 20,
+    "RowNumber": 14,
     "Acquisition": "normal0deg",
     "SliceNumber": 2,
     "SampleEmbeddingRefractiveIndex": 1.42
