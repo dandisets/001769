@@ -19,7 +19,7 @@
     [
       1,
       0,
-      1.16
+      30.16
     ],
     [
       0,
@@ -48,10 +48,10 @@
     "MechanicalTilt": "23 degrees",
     "GridOrder": "left-down",
     "GridType": "snake-by-rows",
-    "GridNumRows": 29,
-    "GridNumCols": 27,
+    "GridNumRows": 30,
+    "GridNumCols": 32,
     "ChunkNumber": 134,
-    "ColNumber": 2,
+    "ColNumber": 27,
     "RowNumber": 5,
     "Acquisition": "tilted23deg",
     "SliceNumber": 2,
