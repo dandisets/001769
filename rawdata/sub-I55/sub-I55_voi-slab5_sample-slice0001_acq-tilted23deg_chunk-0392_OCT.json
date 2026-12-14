@@ -36,7 +36,7 @@
     "X",
     "Y"
   ],
-  "ImageAcquisitionProtocol": "data was acquired using a 1310nm swept-source OCT system with polarization sensitivity; acquisition was performed in a snake-by-rows pattern ordered left-down; acquisition was performed with a 1.16mm step size in X direction and 2.8mm step size in Y direction; acquired at mechanical tilt of 23 degrees; tissue imaged was still on the tissue block and not sliced until after acquisition",
+  "ImageAcquisitionProtocol": "data was acquired using a 1310nm swept-source OCT system with polarization sensitivity, the last tile of the mosaic is a quarter wave plate phantom to measure orientation stability over time.; acquisition was performed in a snake-by-rows pattern ordered left-down; acquisition was performed with a 1.16mm step size in X direction and 2.8mm step size in Y direction; acquired at mechanical tilt of 23 degrees; tissue imaged was still on the tissue block and not sliced until after acquisition",
   "AcquisitionParameters": {
     "CentralWavelength": "1310 nm",
     "XStepSize": "1.16 mm",
