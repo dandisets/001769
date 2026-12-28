@@ -8550,3 +8550,7 @@
 	path = derivatives/james/tests/i80_tests/projections/sub-I80-sample-slice026/sub-I80-sample-slice026-acq-ch1_max.ome.zarr
 	url = https://github.com/dandizarrs/0628afc7-5268-472a-9adc-e8377d377dd6
 	datalad-id = 9d895796-1587-494e-9e3a-e70cf0e335f9
+[submodule "derivatives/sub-I80/stitched/sub-I80-sample-slice026-acq-ch1.ome.zarr"]
+	path = derivatives/sub-I80/stitched/sub-I80-sample-slice026-acq-ch1.ome.zarr
+	url = https://github.com/dandizarrs/0f0e6f66-109c-4468-b6d4-ad4c18bf993a
+	datalad-id = 5158aff3-cb0f-43d3-9f95-8005ade9fbce
